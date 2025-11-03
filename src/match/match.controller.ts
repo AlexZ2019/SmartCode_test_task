@@ -8,7 +8,7 @@ export class MatchController {
 
   @Post()
   match(@Body() body: MatchDto) {
-    const { bookings, claims, testsMap } = body;
-    return this.matchService.matchBookingsWithClaims(bookings, claims, testsMap);
+    const { bookings, claims } = body;
+    return this.matchService.matchBookingsWithClaims(bookings, claims);
   }
 }
