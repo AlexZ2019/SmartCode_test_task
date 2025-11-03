@@ -14,13 +14,7 @@ export interface Claim {
   bookingDate: string;
 }
 
-export interface TestMap {
-  bookingTestId: string;
-  claimTestId: string;
-}
-
 export class MatchDto {
   bookings: Booking[];
   claims: Claim[];
-  testsMap: TestMap[];
 }
